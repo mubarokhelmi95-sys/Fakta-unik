@@ -70,12 +70,21 @@ Panah **wajib** di konten utama, ikon lain opsional. Pakai hanya kalau cocok den
 - **Love:** saat narasi menyebut hal yang indah atau mengharukan.
 - **Kucing:** untuk momen lucu atau mengejutkan.
 
+### 7. Sound efek
+Semua dari folder `Sound efek/`.
+
+- `quick-ting.mp3` **wajib** berbunyi tepat saat tiap ikon muncul (panah, like, pesawat).
+- `whoosh-clean.mp3` saat pindah ke tempat atau fakta baru.
+- Sound efek lain hanya kalau cocok dengan isi konten.
+- Volume di bawah VO, narasi harus tetap jelas.
+
 ## Cek sebelum ekspor
 
 - [ ] Font dari `Font/`
 - [ ] Logo dari `Assets/`
 - [ ] Subtitle sama dengan naskah, tanpa typo
 - [ ] Subtitle pas dengan suara
+- [ ] Quick ting berbunyi saat ikon muncul
 - [ ] Panah muncul di objek utama tiap bagian
 - [ ] Tidak ada layar hitam atau jeda kosong
 - [ ] Tidak ada watermark kreator lain yang dihapus atau ditutupi
